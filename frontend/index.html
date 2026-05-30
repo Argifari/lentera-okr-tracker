@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🕯️ Lentera OKR Tracker v2.0 — Kabinet Lentera Cipta 2026</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+  <div id="save-notif">✓ Tersimpan otomatis</div>
+
+  <div id="login-overlay">
+    <div class="login-box">
+      <div class="login-icon">🕯️</div>
+      <div class="login-title">Lentera OKR Tracker</div>
+      <div class="login-sub">Kabinet Lentera Cipta 2026 · UKM R'nB UNDIP</div>
+      <div class="login-error" id="login-error">⚠️ Username atau password salah. Coba lagi.</div>
+      
+      <label class="login-label">Username</label>
+      <input type="text" class="login-input" id="login-user" placeholder="masukkan username" autocomplete="username" onkeydown="if(event.key==='Enter')window.doLogin()">
+      
+      <label class="login-label">Password</label>
+      <input type="password" class="login-input" id="login-pass" placeholder="masukkan password" autocomplete="current-password" onkeydown="if(event.key==='Enter')window.doLogin()">
+      
+      <button class="login-btn" onclick="window.doLogin()">🔐 Masuk ke Aplikasi</button>
+      <div class="login-hint">Gunakan kredensial resmi kabinet untuk mengakses sistem</div>
+    </div>
+  </div>
+
+  <div id="notif-banner" class="hidden">
+    <span>⚠️</span>
+    <span id="notif-text"></span>
+    <button class="banner-dismiss" onclick="document.getElementById('notif-banner').classList.add('hidden')">✕</button>
+  </div>
+
+  <nav id="sidebar">
+    <div class="sidebar-logo">
+      <h1>🕯️ Lentera OKR Tracker</h1>
+      <p>Kabinet Lentera Cipta 2026</p>
+    </div>
+    
+    <div class="sidebar-section">
+      <div class="sidebar-label">Menu Utama</div>
+      <div class="nav-item active" onclick="window.navigate('dashboard')"><span class="nav-icon">📊</span> Dashboard</div>
+      <div class="nav-item" onclick="window.navigate('feed')"><span class="nav-icon">⚡</span> Live Feed</div>
+      <div class="nav-item" onclick="window.navigate('fungsionaris')"><span class="nav-icon">👥</span> Fungsionaris</div>
+      <div class="nav-item" onclick="window.navigate('rekap')"><span class="nav-icon">📈</span> Rekap OKR</div>
+    </div>
+    
+    <div class="sidebar-section">
+      <div class="sidebar-label">OKR Sheets</div>
+      <div class="nav-item" onclick="window.navigate('sheet','presdir')"><span class="nav-icon">👑</span> Presdir <span class="nav-badge">7</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','vpresdir')"><span class="nav-icon">📋</span> VPresdir <span class="nav-badge">9</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','dirhrd')"><span class="nav-icon">👥</span> Dir-HRD <span class="nav-badge">8</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','dirrnd')"><span class="nav-icon">🔬</span> Dir-RnD <span class="nav-badge">8</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','dirnet')"><span class="nav-icon">🌐</span> Dir-Net <span class="nav-badge">7</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divadmin')"><span class="nav-icon">📁</span> Div-Admin <span class="nav-badge">7</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divedu')"><span class="nav-icon">📚</span> Div-Edu <span class="nav-badge">6</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divakr')"><span class="nav-icon">🎖</span> Div-Akr <span class="nav-badge">7</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divip')"><span class="nav-icon">⚡</span> Div-IP <span class="nav-badge">9</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divep')"><span class="nav-icon">🌱</span> Div-EP <span class="nav-badge">6</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divpr')"><span class="nav-icon">🤝</span> Div-PR <span class="nav-badge">7</span></div>
+      <div class="nav-item" onclick="window.navigate('sheet','divmedia')"><span class="nav-icon">📱</span> Div-Media <span class="nav-badge">7</span></div>
+    </div>
+    
+    <div class="sidebar-user" id="sidebar-user">
+      <div class="sidebar-user-avatar">🧑</div>
+      <div>
+        <div class="sidebar-user-name" id="sidebar-username">fungsionaris</div>
+        <div class="sidebar-user-role">Pengurus Kabinet</div>
+      </div>
+      <button class="logout-btn" onclick="window.doLogout()" title="Keluar">⏏</button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="topbar">
+      <div style="display:flex; align-items:center; gap:12px;">
+        <button class="hamburger" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
+        <div>
+          <div class="topbar-title" id="topbar-title">Dashboard</div>
+          <div class="topbar-org">UKM R'nB UNDIP · Kabinet Lentera Cipta 2026</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div id="clock"></div>
+        <button class="topbar-btn" id="edit-toggle-btn" onclick="window.toggleEditMode()">✏️ Edit Mode: OFF</button>
+        <button class="topbar-btn" id="theme-btn" onclick="window.toggleTheme()"><span class="theme-toggle-icon" id="theme-icon">🌙</span> Dark</button>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div id="page-dashboard" class="page active">
+        <div id="metric-grid" class="metric-grid"></div>
+        <div id="insight-box-container"></div>
+        <div class="grid-2">
+          <div>
+            <div id="top-performer-container"></div>
+            <div class="card">
+              <div class="page-section-title" style="margin-bottom: 12px; font-weight: 700;">🏆 Leaderboard Progress Divisi</div>
+              <div id="leaderboard" class="leaderboard-wrapper"></div>
+            </div>
+          </div>
+          <div class="status-distribution-card">
+            <div class="card" style="margin-bottom:14px;">
+              <div class="page-section-title" style="margin-bottom: 12px; font-weight: 700;">📊 Distribusi Status KR</div>
+              <div id="status-dist"></div>
+            </div>
+            <div class="card">
+              <div class="page-section-title" style="margin-bottom: 12px; font-weight: 700;">📋 Rekap Ringkas OKR</div>
+              <div id="rekap-mini"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-feed" class="page">
+        <div class="feed-container">
+          <div class="feed-input-box">
+            <div style="font-size:14px; font-weight:800; margin-bottom:12px; letter-spacing:-.2px;">⚡ Apa yang sedang terjadi?</div>
+            <div class="feed-form-group">
+              <select id="feed-author-select">
+                <option value="Presdir">👑 President Director</option>
+                <option value="VPresdir">📋 Vice President Director</option>
+                <option value="Dir-HRD">👥 Dir. HRD</option>
+                <option value="Dir-RnD">🔬 Dir. R&D</option>
+                <option value="Dir-Net">🌐 Dir. Networking</option>
+                <option value="Div-Admin">📁 Div. Admin</option>
+                <option value="Div-Edu">📚 Div. Edu</option>
+                <option value="Div-Akr">🎖 Div. Akr</option>
+                <option value="Div-IP">⚡ Div. IP</option>
+                <option value="Div-EP">🌱 Div. EP</option>
+                <option value="Div-PR">🤝 Div. PR</option>
+                <option value="Div-Media">📱 Div. Media</option>
+              </select>
+            </div>
+            <textarea id="feed-input" placeholder="update divisi lo sekarang... maks 280 karakter" maxlength="280" oninput="document.getElementById('char-c').textContent=(280-this.value.length)+' sisa'"></textarea>
+            <div class="feed-actions">
+              <span class="tag-btn" onclick="window.selectTag(this,'[INFO PROKER]')">[INFO PROKER]</span>
+              <span class="tag-btn" onclick="window.selectTag(this,'[RILIS DATA]')">[RILIS DATA]</span>
+              <span class="tag-btn" onclick="window.selectTag(this,'[URGENT]')">[URGENT]</span>
+              <span class="tag-btn" onclick="window.selectTag(this,'[BOOSTER]')">[BOOSTER]</span>
+              <span class="char-count" id="char-c">280 sisa</span>
+              <button class="btn-post" onclick="window.postFeed()">Post Update</button>
+            </div>
+          </div>
+          <div id="feed-list" class="feed-wall"></div>
+        </div>
+      </div>
+
+      <div id="page-fungsionaris" class="page">
+        <div class="fungsionaris-grid" id="func-grid"></div>
+      </div>
+
+      <div id="page-rekap" class="page">
+        <div class="rekap-container">
+          <table class="rekap-master-table" id="rekap-table">
+            <thead>
+              <tr>
+                <th>Jabatan/Divisi</th>
+                <th>Dept.</th>
+                <th>Obj</th>
+                <th>KR</th>
+                <th>Score</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="rekap-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="page-sheet" class="page">
+        <div id="sheet-content"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

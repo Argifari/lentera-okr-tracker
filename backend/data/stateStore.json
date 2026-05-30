@@ -1,0 +1,459 @@
+{
+  "weekly": {
+    "vpresdir_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "dirhrd_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "divakr_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "divip_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "divedu_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "dirnet_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "divpr_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "dirnet_1_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "divedu_0_1": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "presdir_0_0": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "presdir_0_1": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "feed": [
+    {
+      "id": 1,
+      "author": "Div-Edu",
+      "tag": "[INFO PROKER]",
+      "text": "Div-Edu baru aja finalisasi kurikulum RE-ACT untuk 40 sesi 2026 — bank materi udah siap, gas pol anggota aktif semua! 🚀",
+      "time": "30 Mei 2026, 09:15",
+      "color": "#a855f7",
+      "emoji": "📚"
+    },
+    {
+      "id": 2,
+      "author": "Div-IP",
+      "tag": "[RILIS DATA]",
+      "text": "Update BE (Business Enterprise): 7 dari 9 divisi udah launch unit bisnis masing-masing. 2 divisi lagi deadline minggu ini, jangan sampe ketinggalan! ⚡",
+      "time": "29 Mei 2026, 14:22",
+      "color": "#eab308",
+      "emoji": "⚡"
+    },
+    {
+      "id": 3,
+      "author": "VPresdir",
+      "tag": "[BOOSTER]",
+      "text": "Reminder: Laporan progres OKR bulan Mei wajib masuk paling lambat besok tgl 5! Format template sudah di folder Drive kabinet. Semangat semua 💪",
+      "time": "28 Mei 2026, 20:00",
+      "color": "#7048e8",
+      "emoji": "📋"
+    },
+    {
+      "id": 4,
+      "author": "Div-EP",
+      "tag": "[INFO PROKER]",
+      "text": "Mini riset kebutuhan desa binaan Kutaliman udah kelar! Hasilnya: fokus ke literasi digital dan pemberdayaan UMKM lokal. Kunjungan pertama dijadwalkan bulan depan 🌱",
+      "time": "27 Mei 2026, 11:30",
+      "color": "#10b981",
+      "emoji": "🌱"
+    }
+  ],
+  "historyLogs": {
+    "vpresdir_0_0": [
+      {
+        "ts": "31 Mei 2026 06:13",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "31 Mei 2026 06:13",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      },
+      {
+        "ts": "30 Mei 2026 21:51",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 1 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 19:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 1%"
+      },
+      {
+        "ts": "5 Mei 2026 21:00",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      }
+    ],
+    "dirhrd_0_0": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "10 Mei 2026 19:30",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      }
+    ],
+    "divakr_0_0": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "12 Mei 2026 14:15",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      }
+    ],
+    "divip_0_0": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 80 ke —"
+      },
+      {
+        "ts": "29 Mei 2026 14:30",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 80%"
+      }
+    ],
+    "divedu_0_0": [
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 90 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 97 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 98 ke 97%"
+      },
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 99 ke 98%"
+      },
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 100 ke 99%"
+      },
+      {
+        "ts": "30 Mei 2026 21:47",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 100%"
+      },
+      {
+        "ts": "30 Mei 2026 09:20",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 90%"
+      }
+    ],
+    "dirnet_0_0": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 20 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 100 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 19:59",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 100%"
+      },
+      {
+        "ts": "30 Mei 2026 19:59",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke 20%"
+      },
+      {
+        "ts": "30 Mei 2026 19:59",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 100 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 19:58",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 100%"
+      },
+      {
+        "ts": "30 Mei 2026 19:58",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke 100%"
+      },
+      {
+        "ts": "30 Mei 2026 19:58",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 2 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 19:51",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 2%"
+      },
+      {
+        "ts": "30 Mei 2026 19:49",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      }
+    ],
+    "divpr_0_0": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 2 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 20:00",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 15 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 20:00",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 15%"
+      },
+      {
+        "ts": "30 Mei 2026 20:00",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 2%"
+      }
+    ],
+    "dirnet_1_0": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 5 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 20:01",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 5%"
+      }
+    ],
+    "divedu_0_1": [
+      {
+        "ts": "30 Mei 2026 21:50",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 12 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 21:49",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 100 ke —"
+      },
+      {
+        "ts": "30 Mei 2026 21:48",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 100%"
+      },
+      {
+        "ts": "30 Mei 2026 21:48",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 12%"
+      }
+    ],
+    "presdir_0_0": [
+      {
+        "ts": "31 Mei 2026 06:16",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "31 Mei 2026 06:16",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      },
+      {
+        "ts": "31 Mei 2026 06:16",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "31 Mei 2026 06:16",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari 100 ke —"
+      },
+      {
+        "ts": "31 Mei 2026 06:15",
+        "role": "fungsionaris",
+        "action": "Updated W2 dari — ke 100%"
+      },
+      {
+        "ts": "31 Mei 2026 06:15",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      }
+    ],
+    "presdir_0_1": [
+      {
+        "ts": "31 Mei 2026 06:17",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari 100 ke —"
+      },
+      {
+        "ts": "31 Mei 2026 06:16",
+        "role": "fungsionaris",
+        "action": "Updated W1 dari — ke 100%"
+      }
+    ]
+  },
+  "editedData": {
+    "profiles": {},
+    "krs": {}
+  }
+}

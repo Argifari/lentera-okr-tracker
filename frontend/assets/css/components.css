@@ -1,0 +1,581 @@
+/* ==========================================================================
+   LENTERA OKR TRACKER v2.0 — COMPONENTS STYLESHEET (TOTAL CONSOLIDATED)
+   Kabinet Lentera Cipta 2026 — UKM R'nB UNDIP
+   ========================================================================== */
+
+/* ==========================================================================
+   1. LIVE FEED COMPONENTS (ANTI-LUBER & WRAP CONFIGURATION)
+   ========================================================================== */
+.feed-input-box {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+}
+
+/* Memperbaiki select option agar pas di dalam kontainer */
+#feed-author-select {
+  width: 100%;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius-xs);
+  padding: 8px 12px;
+  font-size: 12px;
+  margin-bottom: 10px;
+  font-family: var(--font);
+  outline: none;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+/* Memperbaiki textarea agar presisi mengikuti lebar kotak */
+.feed-input-box textarea {
+  width: 100%;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  padding: 12px;
+  font-size: 13px;
+  color: var(--text);
+  font-family: var(--font);
+  resize: none;
+  outline: none;
+  transition: border-color .15s;
+  min-height: 80px;
+  box-sizing: border-box;
+  display: block;
+}
+
+.feed-input-box textarea:focus {
+  border-color: var(--accent);
+}
+
+/* Penata jajaran tombol tag agar otomatis ganti baris jika penuh */
+.feed-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tag-btn {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text3);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tag-btn:hover {
+  background: var(--bg4);
+  color: var(--text);
+}
+
+.tag-btn.selected {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.btn-post {
+  margin-left: auto;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-xs);
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font);
+  transition: opacity .15s;
+}
+
+.btn-post:hover {
+  opacity: .88;
+}
+
+.char-count {
+  font-size: 11px;
+  color: var(--text3);
+}
+
+/* TIMELINE LIST FEED WALL */
+.feed-item {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 10px;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.feed-item:hover {
+  border-color: var(--border2);
+  box-shadow: var(--shadow-md);
+}
+
+.feed-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.feed-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.feed-author {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.feed-time {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 1px;
+}
+
+.feed-tag {
+  margin-left: auto;
+}
+
+.feed-text {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. OKR SPREADSHEET BUILDERS (INDIVIDUAL DIVISION INTERFACES)
+   ========================================================================== */
+.objective-block {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.objective-title-bar {
+  background: var(--bg3);
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.obj-badge {
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+}
+
+.objective-title-bar h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -.2px;
+}
+
+.kr-list-wrapper {
+  padding: 20px;
+}
+
+.kr-row-container {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.kr-row-container:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+/* PERBAIKAN BARIS HORIZONTAL UTAMA KEY RESULT */
+.kr-main-meta {
+  display: grid;
+  grid-template-columns: 44px 1fr 100px 120px;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.kr-id-tag {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-xs);
+  flex-shrink: 0;
+}
+
+.kr-description {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.kr-score-display {
+  text-align: right;
+  padding-right: 8px;
+}
+
+.kr-score-num {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.kr-score-label {
+  font-size: 10px;
+  color: var(--text3);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-top: 3px;
+}
+
+/* Pembungkus Badge Kanan agar Terstruktur Vertikal */
+.kr-main-meta > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+/* PERBAIKAN RINCIAN KETERANGAN KR GRID (BASELINE, TARGET, PIC) */
+.kr-details-accordion {
+  background: var(--bg3);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  margin-top: 12px;
+  margin-bottom: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.detail-node {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-node h4 {
+  margin: 0;
+  padding: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--text3);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.detail-node p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.detail-node .editable-field {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 13px;
+  padding: 4px 6px;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. OKR WEEKLY CHECK-IN TABLE SYSTEM (ANTI-LUBER GRID LOCK)
+   ========================================================================== */
+.sheet-scroll-area {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg2);
+  margin-top: 14px;
+  margin-bottom: 14px;
+  box-sizing: border-box;
+}
+
+.sheet-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: center;
+  table-layout: fixed;
+}
+
+.sheet-table th {
+  background: var(--bg3);
+  color: var(--text2);
+  font-weight: 700;
+  font-size: 11px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  width: 8.33%;
+}
+
+.sheet-table td {
+  padding: 6px;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  background: var(--bg2);
+  vertical-align: middle;
+}
+
+.sheet-table th:last-child, 
+.sheet-table td:last-child {
+  border-right: none;
+}
+
+/* INPUT MATRIX MINGGUAN W1 - W12 */
+.week-input {
+  width: 100%;
+  height: 28px;
+  border: 1px solid transparent;
+  background: transparent;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  padding: 2px;
+  border-radius: var(--radius-xs);
+  transition: var(--transition);
+  box-sizing: border-box;
+}
+
+.week-input:hover {
+  background: var(--bg3);
+  border-color: var(--border);
+}
+
+.week-input:focus {
+  background: var(--bg2);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+  outline: none;
+}
+
+.week-input:disabled {
+  color: var(--text3);
+  cursor: not-allowed;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+
+/* MENYEMBUNYIKAN PANAH INPUT NUMBER (CHROME & FIREFOX CLEANVIEW) */
+.week-input::-webkit-outer-spin-button,
+.week-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.week-input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* ==========================================================================
+   4. STRATEGI INISIATIF & MITIGASI RISIKO KR GRID (ANTI-LUBER)
+   ========================================================================== */
+.kr-row-container > div[style*="display:grid"] {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 12px !important;
+  margin-top: 14px !important;
+  margin-bottom: 8px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.kr-row-container .detail-node {
+  padding: 12px 14px !important;
+  border-radius: var(--radius-sm) !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  width: 100% !important;
+}
+
+.kr-row-container .detail-node h4 {
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.kr-row-container .detail-node .editable-field {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  font-size: 12.5px !important;
+  padding: 4px 6px !important;
+  border-radius: 4px !important;
+  background: transparent;
+}
+
+[data-edit-mode="true"] .kr-row-container .detail-node .editable-field {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 1.5px dashed var(--border2) !important;
+}
+
+/* ==========================================================================
+   5. INTERACTIVE BADGES & EDIT MODE CONTEXTS
+   ========================================================================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-on { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-border); }
+.badge-risk { background: var(--yellow-bg); color: var(--yellow); border: 1px solid var(--yellow-border); }
+.badge-behind { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+.badge-done { background: var(--accent-bg); color: var(--accent); border: 1px solid var(--accent-border); }
+.badge-planned { background: var(--bg3); color: var(--text3); border: 1px solid var(--border); }
+.badge-sustain { background: var(--cyan-bg); color: var(--cyan); border: 1px solid var(--border); }
+.badge-growth { background: var(--purple-bg); color: var(--purple); border: 1px solid var(--purple-border); }
+
+/* Dynamic Inline Input Field System */
+.editable-field {
+  border: 1.5px dashed transparent;
+  border-radius: 4px;
+  padding: 1px 4px;
+  transition: border-color .15s, background .15s;
+  outline: none;
+  font-family: var(--font);
+  font-size: inherit;
+  color: inherit;
+  background: transparent;
+}
+
+[data-edit-mode="true"] .editable-field {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  cursor: text;
+}
+
+/* ==========================================================================
+   6. AUDIT TRAIL / LOGS LAYOUT
+   ========================================================================== */
+.audit-trail-section {
+  margin-top: 14px;
+  border-top: 1px dashed var(--border);
+  padding-top: 12px;
+}
+
+.audit-trail-section h4 {
+  margin: 0 0 8px 0;
+  font-size: 11px;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logs-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.log-node {
+  display: flex;
+  gap: 8px;
+  font-size: 11.5px;
+  background: var(--bg3);
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  line-height: 1.4;
+}
+
+.log-ts { color: var(--text3); font-family: var(--mono); }
+.log-role { color: var(--accent); font-weight: 700; }
+.log-action { color: var(--text); }
+
+/* ==========================================================================
+   7. RESPONSIVE BREAKPOINTS MODIFIER
+   ========================================================================== */
+@media (max-width: 768px) {
+  .kr-main-meta {
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+  }
+  .kr-score-display {
+    text-align: left;
+    padding-left: 0;
+  }
+  .kr-main-meta > div:last-child {
+    align-items: flex-start;
+    grid-column: span 2;
+  }
+  .kr-details-accordion {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  .kr-row-container > div[style*="display:grid"] {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+}

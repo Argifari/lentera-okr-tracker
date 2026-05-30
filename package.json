@@ -1,0 +1,29 @@
+{
+    "name": "lentera-okr-tracker",
+    "version": "2.0.0",
+    "description": "Aplikasi pelacak OKR modular real-time untuk Kabinet Lentera Cipta 2026",
+    "type": "module",
+    "main": "backend/server.js",
+    "scripts": {
+      "start": "node backend/server.js",
+      "dev": "nodemon backend/server.js",
+      "client": "npx http-server frontend -p 3000"
+    },
+    "keywords": [
+      "okr",
+      "tracker",
+      "management",
+      "express",
+      "modular"
+    ],
+    "author": "Muhammad Firdaus Argifari",
+    "license": "MIT",
+    "dependencies": {
+      "cors": "^2.8.5",
+      "express": "^4.19.2"
+    },
+    "devDependencies": {
+      "http-server": "^14.1.1",
+      "nodemon": "^3.1.0"
+    }
+  }

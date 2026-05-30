@@ -1,0 +1,187 @@
+/* ==========================================================================
+   LENTERA OKR TRACKER v2.0 — VARIABLES & DESIGN SYSTEM
+   Kabinet Lentera Cipta 2026 — UKM R'nB UNDIP
+   ========================================================================== */
+
+/* ==========================================================================
+   1. CORE VARIABLES (LIGHT THEME DEFAULT)
+   ========================================================================== */
+:root {
+  /* Fonts */
+  --font: 'DM Sans', sans-serif;
+  --mono: 'DM Mono', monospace;
+  
+  /* Layout Dimensions */
+  --sidebar-w: 256px;
+  --header-h: 58px;
+  
+  /* Border Radii */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-xs: 6px;
+  
+  /* Animation Transitions */
+  --transition: all .2s ease;
+
+  /* Theme Color Palette - Light Mode */
+  --bg: #f8f9fc;
+  --bg2: #ffffff;
+  --bg3: #f1f3f8;
+  --bg4: #e8ebf3;
+  --border: #e2e6f0;
+  --border2: #d0d5e8;
+  --text: #111827;
+  --text2: #4b5563;
+  --text3: #9ca3af;
+  
+  --sidebar-bg: #ffffff;
+  --sidebar-border: #e8ebf3;
+  --topbar-bg: rgba(248, 249, 252, 0.92);
+  
+  /* Shadows */
+  --shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,.08);
+  --shadow-lg: 0 10px 25px -5px rgba(0,0,0,.1), 0 10px 10px -5px rgba(0,0,0,.04);
+  
+  /* Brand Semantic Colors */
+  --accent: #4361ee;
+  --accent-bg: #eef1fd;
+  --accent-border: #c7d0f8;
+  --accent2: #7048e8;
+  
+  --green: #16a34a;
+  --green-bg: #f0fdf4;
+  --green-border: #bbf7d0;
+  
+  --yellow: #d97706;
+  --yellow-bg: #fffbeb;
+  --yellow-border: #fde68a;
+  
+  --red: #dc2626;
+  --red-bg: #fef2f2;
+  --red-border: #fecaca;
+  
+  --purple: #7c3aed;
+  --purple-bg: #f5f3ff;
+  --purple-border: #ddd6fe;
+  
+  --cyan: #0891b2;
+  --cyan-bg: #ecfeff;
+  
+  /* Feature Specific Colors */
+  --login-overlay-bg: rgba(241, 243, 248, 0.98);
+  --notif-banner: #fffbeb;
+  --notif-border: #fde68a;
+  --notif-text: #92400e;
+  
+  --insight-excellent-bg: #f0fdf4;
+  --insight-excellent-border: #86efac;
+  --insight-critical-bg: #fef2f2;
+  --insight-critical-border: #fca5a5;
+  
+  /* Alias generic untuk komponen visual */
+  --surface: var(--bg2);
+  --muted: var(--text3);
+}
+
+/* ==========================================================================
+   2. THEME VARIANT (DARK MODE OVERRIDES)
+   ========================================================================== */
+[data-theme="dark"] {
+  --bg: #0f1117;
+  --bg2: #161b27;
+  --bg3: #1e2535;
+  --bg4: #252d42;
+  --border: #2a3350;
+  --border2: #334060;
+  --text: #e8edf5;
+  --text2: #8a95b0;
+  --text3: #5a6482;
+  
+  --sidebar-bg: #161b27;
+  --sidebar-border: #2a3350;
+  --topbar-bg: rgba(15, 17, 23, 0.92);
+  
+  --shadow: 0 1px 3px rgba(0,0,0,.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,.4);
+  --shadow-lg: 0 10px 25px -5px rgba(0,0,0,.5);
+  
+  --accent: #4f7dff;
+  --accent-bg: rgba(79, 125, 255, 0.12);
+  --accent-border: rgba(79, 125, 255, 0.25);
+  --accent2: #7c5dff;
+  
+  --green: #22c55e;
+  --green-bg: #0d2a1a;
+  --green-border: #15532e;
+  
+  --yellow: #eab308;
+  --yellow-bg: #2a2008;
+  --yellow-border: #633a0e;
+  
+  --red: #ef4444;
+  --red-bg: #2a0d0d;
+  --red-border: #7f1d1d;
+  
+  --purple: #a855f7;
+  --purple-bg: #1a0d2a;
+  --purple-border: #6b21a8;
+  
+  --cyan: #22d3ee;
+  --cyan-bg: #0d2a32;
+  
+  --login-overlay-bg: rgba(9, 11, 17, 0.98);
+  --notif-banner: #2a2008;
+  --notif-border: #633a0e;
+  --notif-text: #fde68a;
+  
+  --insight-excellent-bg: #0d2a1a;
+  --insight-excellent-border: #15532e;
+  --insight-critical-bg: #2a0d0d;
+  --insight-critical-border: #7f1d1d;
+}
+
+/* ==========================================================================
+   3. GLOBAL CSS RESET & LAYOUT TIMING
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background .25s ease, color .25s ease;
+}
+
+/* Base Utility Classes */
+.mt8 { margin-top: 8px; }
+.mt12 { margin-top: 12px; }
+.mt16 { margin-top: 16px; }
+.mt20 { margin-top: 20px; }
+.divider { border: none; border-top: 1px solid var(--border); margin: 14px 0; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+
+/* Custom Webkit Scrollbar Configuration */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text3);
+}

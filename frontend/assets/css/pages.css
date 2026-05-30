@@ -1,0 +1,456 @@
+/* ==========================================================================
+   LENTERA OKR TRACKER v2.0 — PAGES STYLESHEET (TOTAL CONSOLIDATED)
+   Kabinet Lentera Cipta 2026 — UKM R'nB UNDIP
+   ========================================================================== */
+
+/* ==========================================================================
+   1. GLOBAL PAGE ROUTING & BASE SECTION STYLES
+   ========================================================================== */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Judul Sub-Seksi Internal Halaman (Section Title) */
+.page-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* ==========================================================================
+   2. DASHBOARD PAGE COMPONENTS (PERBAIKAN TOTAL LAYOUT)
+   ========================================================================== */
+
+/* KOTAK ANALISIS KESEHATAN (CABINET HEALTH INSIGHT) */
+.insight-box {
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1px solid;
+  box-shadow: var(--shadow);
+}
+
+.insight-box.excellent { background: var(--insight-excellent-bg); border-color: var(--insight-excellent-border); }
+.insight-box.warning { background: var(--yellow-bg); border-color: var(--yellow-border); }
+.insight-box.critical { background: var(--insight-critical-bg); border-color: var(--insight-critical-border); }
+
+.insight-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.insight-label {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.insight-text {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* DIVISI TERBAIK (DIVISION OF THE WEEK) */
+.top-performer {
+  background: linear-gradient(135deg, #fef9c3, #fef08a);
+  border: 1px solid #fde047;
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 12px rgba(234, 179, 8, 0.15);
+}
+
+[data-theme="dark"] .top-performer {
+  background: linear-gradient(135deg, #2d2600, #3d3400);
+  border-color: #633a0e;
+}
+
+.top-performer-info {
+  flex: 1;
+}
+
+.top-performer-title {
+  font-size: 10px;
+  font-weight: 800;
+  color: #92400e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+}
+
+[data-theme="dark"] .top-performer-title {
+  color: #fde68a;
+}
+
+.top-performer-name {
+  font-size: 15px;
+  font-weight: 800;
+  color: #78350f;
+  letter-spacing: -.2px;
+}
+
+[data-theme="dark"] .top-performer-name {
+  color: #fef08a;
+}
+
+.top-performer-score {
+  font-size: 24px;
+  font-weight: 800;
+  color: #d97706;
+  font-family: var(--mono);
+}
+
+[data-theme="dark"] .top-performer-score {
+  color: #fde68a;
+}
+
+/* PAPAN PERINGKAT PROGRESS (PENYELAMAT BAR GESER VERTIKAL) */
+.lb-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.lb-item:last-child {
+  border-bottom: none;
+}
+
+.lb-rank {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text3);
+  width: 20px;
+  text-align: center;
+  font-family: var(--mono);
+}
+
+.lb-name {
+  font-size: 13px;
+  font-weight: 600;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lb-bar-wrap {
+  width: 120px;
+  height: 5px;
+  background: var(--bg3);
+  border-radius: 3px;
+  overflow: hidden;
+  flex-shrink: 0; /* Mencegah bar mengecil tak beraturan */
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width .5s ease;
+}
+
+.lb-pct {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text2);
+  width: 38px;
+  text-align: right;
+  font-family: var(--mono);
+  flex-shrink: 0;
+}
+
+/* SEGMEN BAGAN DISTRIBUSI STATUS KEY RESULTS */
+.status-dist-bar {
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  margin-top: 8px;
+}
+
+.status-dist-bar .seg {
+  height: 100%;
+  transition: width .5s ease;
+}
+
+/* ==========================================================================
+   3. REKAP TABLE SYSTEM (DASHBOARD MINI-TABLE & MASTER REKAP TABULAR)
+   ========================================================================== */
+
+/* KONTEN PREVENTER: Pembungkus agar tabel besar memiliki scroll area di ponsel */
+.rekap-container {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+}
+
+/* ── TABEL MINI (DASHBOARD) ── */
+.rekap-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.rekap-table th {
+  background: var(--bg3);
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: .7px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rekap-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text2);
+}
+
+.rekap-table tr:hover td {
+  background: var(--bg3);
+}
+
+.rekap-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── TABEL MASTER BESAR (HALAMAN MENU UTAMA REKAP OKR) ── */
+.rekap-master-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  background: var(--bg2);
+  text-align: left;
+}
+
+.rekap-master-table th {
+  background: var(--bg3);
+  color: var(--text2);
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--border);
+}
+
+.rekap-master-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  vertical-align: middle;
+  transition: background 0.15s ease;
+}
+
+.rekap-master-table tr:hover td {
+  background: var(--bg3);
+}
+
+.rekap-master-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Sinkronisasi Jenis Font Angka Kolom Skor */
+.rekap-master-table td:nth-child(5) {
+  font-family: var(--mono);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   4. FUNGSIONARIS GRID (DIREKTORI FUNGSIONARIS 4-KOLOM SINKRON)
+   ========================================================================== */
+.fungsionaris-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.func-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 9px;
+  transition: var(--transition);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+
+.func-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.func-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.func-name { font-size: 13px; font-weight: 700; color: var(--text); }
+.func-role { font-size: 11px; color: var(--accent); font-weight: 600; }
+.func-dept { font-size: 11px; color: var(--text3); }
+
+/* ==========================================================================
+   5. RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .fungsionaris-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .fungsionaris-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .rekap-master-table th, 
+  .rekap-master-table td {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .lb-bar-wrap {
+    width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fungsionaris-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   PERBAIKAN TOTAL: SHEET HEADER METADATA (NAMA, JABATAN, DIVISI, EMOJI)
+   ========================================================================== */
+
+.sheet-header-info {
+  display: flex !important;
+  align-items: center !important;
+  gap: 18px !important;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Mengunci ukuran kotak emoji profil */
+.sheet-header-emoji {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+/* Penata susunan teks metadata (Nama, Role, Detail Major/Fungsi) */
+.sheet-header-meta {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  flex: 1;
+  width: 100%;
+}
+
+.sheet-header-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -.4px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.sheet-header-title .editable-field {
+  padding: 2px 4px;
+}
+
+.sheet-header-lead {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: -2px;
+}
+
+/* Penata baris badge major, departemen, dan fungsi agar horizontal rapi */
+.sheet-header-dept {
+  font-size: 12px;
+  color: var(--text3);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap; /* Melipat rapi ke bawah jika layar mengecil */
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.sheet-header-dept .editable-field {
+  color: var(--text2);
+  font-weight: 600;
+}
+
+/* RESPONSIF: Otomatis adaptasi layout jika dibuka di layar seluler */
+@media (max-width: 680px) {
+  .sheet-header-info {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    padding: 16px;
+  }
+  
+  .sheet-header-emoji {
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+  }
+  
+  .sheet-header-dept {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

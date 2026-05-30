@@ -1,0 +1,331 @@
+/* ==========================================================================
+   LENTERA OKR TRACKER v2.0 — CORE LAYOUT & SIDEBAR INFRASTRUCTURE
+   ========================================================================== */
+
+/* ========================================================= */
+/* SIDEBAR SYSTEM */
+/* ========================================================= */
+#sidebar {
+  position: fixed; top: 0; left: 0;
+  width: var(--sidebar-w); height: 100vh;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--sidebar-border);
+  display: flex; flex-direction: column;
+  z-index: 100; overflow-y: auto;
+  transition: background .25s, border-color .25s, transform .3s;
+}
+.sidebar-logo {
+  padding: 18px 18px 14px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.sidebar-logo h1 { font-size: 14px; font-weight: 800; letter-spacing: -.2px; }
+.sidebar-logo p { font-size: 11px; color: var(--text3); margin-top: 2px; }
+.sidebar-section { padding: 12px 10px 6px; }
+.sidebar-label { font-size: 10px; font-weight: 700; color: var(--text3); letter-spacing: 1.5px; text-transform: uppercase; padding: 0 8px; margin-bottom: 4px; }
+
+.nav-item {
+  display: flex; align-items: center; gap: 9px;
+  padding: 8px 10px; border-radius: var(--radius-xs);
+  cursor: pointer; transition: var(--transition);
+  font-size: 13px; color: var(--text2); font-weight: 500;
+  margin-bottom: 1px; position: relative; user-select: none;
+}
+.nav-item:hover { background: var(--bg3); color: var(--text); }
+.nav-item.active { background: var(--accent-bg); color: var(--accent); }
+.nav-item.active::before { content:''; position: absolute; left: 0; top: 20%; height: 60%; width: 3px; background: var(--accent); border-radius: 0 3px 3px 0; }
+.nav-badge { margin-left: auto; background: var(--bg4); color: var(--text3); font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 99px; font-family: var(--mono); }
+.nav-item.active .nav-badge { background: var(--accent-bg); color: var(--accent); }
+.nav-icon { width: 16px; text-align: center; font-size: 14px; flex-shrink: 0; }
+
+.sidebar-user {
+  margin-top: auto; padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  display: flex; align-items: center; gap: 10px;
+  flex-shrink: 0;
+}
+.sidebar-user-avatar { width: 32px; height: 32px; border-radius: 9px; background: var(--accent-bg); display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0; }
+.sidebar-user-name { font-size: 12px; font-weight: 700; }
+.sidebar-user-role { font-size: 10px; color: var(--text3); }
+.logout-btn { margin-left: auto; background: none; border: none; color: var(--text3); cursor: pointer; font-size: 13px; padding: 4px; transition: color .15s; }
+.logout-btn:hover { color: var(--red); }
+
+/* ========================================================= */
+/* MAIN CONTENT SPACE */
+/* ========================================================= */
+#main { 
+  margin-left: var(--sidebar-w); 
+  min-height: 100vh; 
+}
+
+.topbar {
+  position: sticky; 
+  top: 0; 
+  z-index: 50;
+  height: var(--header-h);
+  background: var(--topbar-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between;
+  padding: 0 28px;
+  transition: background .25s, border-color .25s;
+}
+
+.topbar-title { 
+  font-size: 15px; 
+  font-weight: 800; 
+  letter-spacing: -.2px; 
+}
+
+.topbar-org { 
+  font-size: 11px; 
+  color: var(--text3); 
+  margin-top: 1px; 
+}
+
+/* Penyelamat Tombol Geser: Mengembalikan struktur flex baris */
+.topbar-actions { 
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+}
+
+.topbar-btn {
+  display: flex; 
+  align-items: center; 
+  gap: 6px;
+  background: var(--bg3); 
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs); 
+  padding: 7px 12px;
+  font-size: 12px; 
+  font-weight: 600; 
+  color: var(--text2);
+  cursor: pointer; 
+  transition: var(--transition); 
+  font-family: var(--font);
+  white-space: nowrap; /* Mencegah teks tombol terpotong atau ganti baris */
+}
+
+.topbar-btn:hover { 
+  background: var(--bg4); 
+  color: var(--text); 
+}
+
+.topbar-btn.active-edit { 
+  background: var(--accent-bg); 
+  border-color: var(--accent-border); 
+  color: var(--accent); 
+}
+
+.content { 
+  padding: 24px 28px; 
+}
+
+/* ========================================================= */
+/* GENERIC CONTAINERS & GRIDS */
+/* ========================================================= */
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: background .25s, border-color .25s;
+}
+.card-sm { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; box-shadow: var(--shadow); }
+.metric-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
+.metric-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+.metric-card:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); }
+.metric-label { font-size: 11px; color: var(--text3); font-weight: 600; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 8px; }
+.metric-value { font-size: 28px; font-weight: 800; color: var(--text); line-height: 1; margin-bottom: 4px; letter-spacing: -.5px; }
+.metric-value.accent { color: var(--accent); }
+.metric-sub { font-size: 11px; color: var(--text3); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+
+/* ========================================================= */
+/* NOTIFICATION BANNER & OVERLAYS */
+/* ========================================================= */
+#notif-banner {
+  background: var(--notif-banner);
+  border-bottom: 1px solid var(--notif-border);
+  color: var(--notif-text);
+  padding: 10px 28px;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: sticky;
+  top: var(--header-h);
+  z-index: 40;
+  margin-left: var(--sidebar-w);
+}
+#notif-banner.hidden { display: none; }
+.banner-dismiss {
+  margin-left: auto;
+  background: none; border: none;
+  color: var(--notif-text);
+  cursor: pointer; font-size: 16px;
+  opacity: .6; transition: opacity .15s;
+  padding: 0 4px;
+}
+.banner-dismiss:hover { opacity: 1; }
+
+#clock { font-size: 11px; color: var(--text3); font-family: var(--mono); }
+.hamburger { display: none; background: none; border: none; color: var(--text); cursor: pointer; font-size: 20px; padding: 4px; }
+
+/* RESPONSIVE LAYOUT */
+@media(max-width:900px){
+  .hamburger { display: block; }
+  #sidebar { transform: translateX(-100%); }
+  #sidebar.open { transform: translateX(0); }
+  #main { margin-left: 0; }
+  #notif-banner { margin-left: 0; }
+  .metric-grid { grid-template-columns: 1fr 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   LENTERA OKR TRACKER v2.0 — LOGIN OVERLAY & VISIBILITY UTILITIES
+   ========================================================================== */
+
+#login-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--bg); /* Menutup penuh seluruh background dashboard di belakangnya */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; /* Angka tertinggi agar dashboard tidak menembus tirai login */
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* Kotak Dialog Form Login */
+.login-box {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: background .25s, border-color .25s;
+}
+
+.login-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.login-title {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  color: var(--text);
+}
+
+.login-sub {
+  font-size: 11.5px;
+  color: var(--text3);
+  margin-top: 2px;
+  margin-bottom: 20px;
+}
+
+/* Banner Pesan Galat Kredensial */
+.login-error {
+  display: none;
+  background: var(--red-bg);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  color: var(--red);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: var(--radius-xs);
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.login-error.show {
+  display: block;
+}
+
+/* Input Fields & Labels */
+.login-label {
+  display: block;
+  text-align: left;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--text2);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.login-input {
+  width: 100%;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  padding: 9px 12px;
+  font-size: 13px;
+  color: var(--text);
+  font-family: var(--font);
+  margin-bottom: 14px;
+  transition: border-color 0.15s;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* Tombol Akses */
+.login-btn {
+  width: 100%;
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-xs);
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  margin-top: 4px;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+.login-hint {
+  font-size: 10.5px;
+  color: var(--text3);
+  margin-top: 12px;
+}
+
+/* ========================================================= */
+/* GLOBAL UTILITIES: VISIBILITY CONTROL */
+/* ========================================================= */
+.hidden {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
